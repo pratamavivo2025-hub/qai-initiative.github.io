@@ -5,139 +5,133 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Q-AI — Exploring Intelligence. Shaping Tomorrow.</title>
 <meta name="description" content="Q-AI is an independent technology initiative exploring artificial intelligence, research, and human progress.">
-<meta name="theme-color" content="#101411">
+<meta name="theme-color" content="#111512">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Q-AI — Independent Technology Initiative">
 <meta property="og:description" content="Exploring Intelligence. Shaping Tomorrow.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23101411'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23D5F36A' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111512'/%3E%3Ccircle cx='16' cy='16' r='7' fill='none' stroke='%23D7F36A' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;900&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="loader" id="loader" aria-hidden="true"><span class="ld-t">Q<i>-</i>AI</span><span class="ld-n mono" id="ldn">000</span></div>
+<div class="cursor" id="cursor" aria-hidden="true"></div>
 
-<header class="nav" id="nav">
+<header class="nav">
   <a class="mark" href="#home" aria-label="Q-AI home">Q<i>-</i>AI</a>
   <button class="burger" id="burger" aria-expanded="false" aria-controls="menu"><span>Menu</span></button>
   <nav id="menu" class="menu" aria-label="Primary">
-    <a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a>
-    <a href="#projects">Projects</a><a href="#principles">Principles</a><a href="#contact">Contact</a>
+    <span class="ind" id="ind" aria-hidden="true"></span>
+    <a href="#home">Home</a><a href="#about">About</a><a href="#research">Research</a><a href="#projects">Projects</a><a href="#principles">Principles</a><a href="#contact">Contact</a>
   </nav>
 </header>
 
 <main id="main">
 <section class="hero" id="home">
-  <p class="meta hero-meta"><span>Independent technology initiative</span><span>Research / Notes / 2026</span></p>
-  <h1 aria-label="Exploring Intelligence. Shaping Tomorrow.">
-    <span class="ln"><span>Exploring</span></span>
-    <span class="ln"><span>Intelligence.</span></span>
-    <span class="ln"><span>Shaping</span></span>
-    <span class="ln"><span>Tomorrow.</span></span>
-  </h1>
-  <figure class="hero-photo skel">
-    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=88" width="1500" height="1000" alt="Close view of a circuit board with fine copper traces" data-parallax fetchpriority="high">
-    <span class="scan" aria-hidden="true"></span>
+  <p class="meta hero-meta"><span>Independent technology initiative</span><span>Index 01 — 06</span></p>
+  <figure class="hero-photo skel" id="heroPhoto">
+    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1500&q=88" width="1500" height="1000" alt="Close view of a circuit board with fine copper traces" fetchpriority="high">
     <figcaption class="meta">Fig. 01 — Hardware, close study</figcaption>
   </figure>
-  <div class="hero-copy">
+  <h1 id="h1" aria-label="Exploring intelligence. Shaping tomorrow.">
+    <span class="ln"><span class="sp">Exploring</span></span>
+    <span class="ln it c-lime"><span class="sp">intelligence.</span></span>
+    <span class="ln"><span class="sp">Shaping</span></span>
+    <span class="ln it c-orange"><span class="sp">tomorrow.</span></span>
+  </h1>
+  <div class="hero-foot">
     <p>An independent technology initiative exploring the intersection of artificial intelligence, research, and human progress.</p>
-    <a class="btn" href="#about">Begin exploring <b aria-hidden="true">↓</b></a>
+    <a class="btn" href="#manifesto" data-magnetic><span>Begin exploring</span><b aria-hidden="true">↓</b></a>
   </div>
+</section>
+
+<section class="manifesto" id="manifesto">
+  <p class="meta">Manifesto</p>
+  <p class="big" id="words">We explore how <mark>intelligent systems</mark> work. We test ideas in small <mark>experiments</mark>. We follow the <mark>evidence</mark>, and we say what we find.</p>
 </section>
 
 <section class="about light" id="about">
-  <p class="meta" data-reveal>About Q-AI</p>
   <div class="about-grid">
-    <h2 data-reveal>An initiative, not a product.</h2>
     <div>
-      <p class="lead" data-reveal>Q-AI is an independent technology initiative. We study how intelligent systems work, test ideas in small experiments, and write down what we learn.</p>
-      <dl class="mv">
-        <div data-reveal><dt>Mission</dt><dd>To explore emerging technologies, encourage evidence-based thinking, and contribute to a deeper understanding of intelligent systems.</dd></div>
-        <div data-reveal><dt>Vision</dt><dd>To participate in shaping a future where technology and intelligence advance responsibly.</dd></div>
-      </dl>
+      <p class="meta">About Q-AI</p>
+      <h2>An initiative,<br><em>not a product.</em></h2>
+    </div>
+    <div class="about-copy">
+      <p class="lead">Q-AI is an independent technology initiative that studies intelligent systems and writes down what it learns.</p>
+      <div class="mv">
+        <div><span class="meta">Mission</span><p>To explore emerging technologies, encourage evidence-based thinking, and contribute to a deeper understanding of intelligent systems.</p></div>
+        <div><span class="meta">Vision</span><p class="serif">To participate in shaping a future where technology and intelligence advance responsibly.</p></div>
+      </div>
     </div>
   </div>
-  <figure class="wide skel" data-reveal>
-    <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=88" width="1600" height="900" alt="The Earth at night with glowing city lights seen from orbit" data-parallax>
-    <figcaption class="meta">Fig. 02 — Global systems, seen from above</figcaption>
+  <figure class="wide skel" data-clip>
+    <img loading="lazy" src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=1600&q=88" width="1600" height="900" alt="The Earth at night with glowing city lights seen from orbit">
+    <figcaption class="meta">Fig. 02 — Global systems, seen from orbit</figcaption>
   </figure>
 </section>
 
-<section class="research" id="research">
-  <div class="sec-head"><p class="meta" data-reveal>Research areas</p><h2 data-reveal>Six areas of inquiry.</h2></div>
-  <ol class="areas">
-    <li class="a a1" data-reveal><span class="n">01</span><h3>Artificial Intelligence</h3><p>How learning systems represent, reason, and fail.</p></li>
-    <li class="a a2" data-reveal><span class="n">02</span><h3>Technology Research</h3><p>Reading, testing, and documenting emerging tools.</p></li>
-    <li class="a a3 has-img" data-reveal>
-      <span class="n">03</span><h3>Computer Science</h3><p>Algorithms, systems, and the foundations underneath.</p>
-      <div class="skel thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1200&q=88" width="1200" height="800" alt="Illuminated digital art installation in a dark room"></div>
-    </li>
-    <li class="a a4" data-reveal><span class="n">04</span><h3>Economic and Strategic Perspectives</h3><p>How technology shifts markets, incentives, and strategy.</p></li>
-    <li class="a a5" data-reveal><span class="n">05</span><h3>Innovation and Future Technology</h3><p>Early signals and where they may lead.</p></li>
-    <li class="a a6" data-reveal><span class="n">06</span><h3>AI Ethics and Responsible Development</h3><p>Building and using intelligent systems with care and accountability.</p></li>
-  </ol>
+<section class="research" id="research" aria-label="Research areas">
+  <div class="rs-track" id="track">
+    <div class="rs rs-intro"><p class="meta">Research areas</p><h2>Six areas<br>of <em>inquiry.</em></h2><p class="meta hint">Keep scrolling →</p></div>
+    <article class="rs"><span class="num">01</span><h3>Artificial Intelligence</h3><p>How learning systems represent, reason, and fail.</p></article>
+    <article class="rs rs-img lime"><span class="num">02</span><h3>Technology Research</h3><p>Reading, testing, and documenting emerging tools.</p>
+      <div class="skel thumb"><img loading="lazy" src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1200&q=88" width="1200" height="800" alt="Illuminated digital art installation in a dark room"></div></article>
+    <article class="rs"><span class="num">03</span><h3>Computer Science</h3><p>Algorithms, systems, and the foundations underneath.</p></article>
+    <article class="rs ivory"><span class="num">04</span><h3>Economic and Strategic Perspectives</h3><p>How technology shifts markets, incentives, and strategy.</p></article>
+    <article class="rs"><span class="num">05</span><h3>Innovation and Future Technology</h3><p>Early signals, and where they may lead.</p></article>
+    <article class="rs orange"><span class="num">06</span><h3>AI Ethics and Responsible Development</h3><p>Building and using intelligent systems with care and accountability.</p></article>
+  </div>
 </section>
 
-<section class="projects light-alt" id="projects">
-  <p class="meta" data-reveal>Featured project</p>
+<section class="projects" id="projects">
+  <p class="meta">Featured project</p>
   <div class="proj">
     <div>
-      <h2 data-reveal>Quora AI</h2>
-      <p class="tag" data-reveal>Experimental research assistant prototype</p>
-      <p class="lead" data-reveal>Quora AI is a prototype built to test ideas, not a deployed commercial product. It explores how several cooperating AI agents can support research and structured analysis, with answers that point to evidence.</p>
-      <ul class="facts" data-reveal>
-        <li>Multi-agent AI architecture</li><li>Six knowledge domains</li><li>Eighteen specialist role configurations</li><li>Evidence-oriented responses</li><li>Research assistance and structured analysis</li>
-      </ul>
+      <h2 class="pj">Quora<br><em>AI</em></h2>
+      <p class="tag">Experimental research assistant prototype</p>
+      <p class="lead">Quora AI is a prototype built to test ideas. It is not a deployed commercial product. It explores how several cooperating AI agents can support research and structured analysis, with answers that point to evidence.</p>
+      <ul class="facts"><li>Multi-agent AI architecture</li><li>Six knowledge domains</li><li>Eighteen specialist role configurations</li><li>Evidence-oriented responses</li><li>Research assistance and structured analysis</li></ul>
     </div>
     <aside>
+      <figure class="skel tall" data-clip><img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=85" width="1800" height="1000" alt="People working together around a table with laptops"></figure>
       <h3 class="meta">Knowledge domains</h3>
-      <ol class="domains" data-reveal>
-        <li>Investing</li><li>Science</li><li>Economics</li><li>Programming</li><li>Philosophy &amp; Behavioral Psychology</li><li>General Knowledge</li>
-      </ol>
+      <ol class="domains"><li>Investing</li><li>Science</li><li>Economics</li><li>Programming</li><li>Philosophy &amp; Behavioral Psychology</li><li>General Knowledge</li></ol>
       <h3 class="meta">Built with</h3>
-      <p class="stack" data-reveal><span>Python</span><span>Streamlit</span><span>OpenRouter</span></p>
+      <p class="stack"><span>Python</span><span>Streamlit</span><span>OpenRouter</span></p>
     </aside>
   </div>
-  <figure class="wide short skel" data-reveal>
-    <img loading="lazy" src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1800&q=85" width="1800" height="1000" alt="People working together around a table with laptops" data-parallax>
-    <figcaption class="meta">Fig. 03 — Collaborative research</figcaption>
-  </figure>
 </section>
 
 <section class="principles light" id="principles">
-  <div class="sec-head"><p class="meta" data-reveal>Principles</p><h2 data-reveal>How we work.</h2></div>
+  <p class="meta">Principles</p>
   <ul class="pr">
-    <li data-reveal>Curiosity</li><li data-reveal>Evidence</li><li data-reveal>Innovation</li>
-    <li data-reveal>Responsibility</li><li data-reveal>Independent Thinking</li><li data-reveal>Continuous Learning</li>
+    <li><span class="meta">01</span>Curiosity</li><li class="it"><span class="meta">02</span>Evidence</li><li><span class="meta">03</span>Innovation</li>
+    <li class="it"><span class="meta">04</span>Responsibility</li><li><span class="meta">05</span>Independent Thinking</li><li class="it"><span class="meta">06</span>Continuous Learning</li>
   </ul>
 </section>
 
 <section class="founders" id="founders">
-  <figure class="skel horizon">
-    <img loading="lazy" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1500&q=85" width="1500" height="1000" alt="Mountain ridge at dusk under a wide sky" data-parallax>
-  </figure>
+  <figure class="skel horizon" data-clip><img loading="lazy" src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1500&q=85" width="1500" height="1000" alt="Mountain ridge at dusk under a wide sky"></figure>
   <div>
-    <p class="meta" data-reveal>Founders</p>
-    <h2 data-reveal>Gugu &amp; Xfixcy</h2>
-    <p data-reveal>Founders of Q-AI.</p>
+    <p class="meta">Founders</p>
+    <h2 class="names">Gugu <em class="c-orange">&amp;</em> Xfixcy</h2>
+    <p class="sage">Founders of Q-AI.</p>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <p class="meta" data-reveal>Contact</p>
-  <h2 data-reveal>Write to us.</h2>
-  <a class="mail" href="mailto:xfixcy6543@gmail.com" data-reveal>xfixcy6543@gmail.com</a>
+  <p class="meta">Contact</p>
+  <h2>Write to <em>us.</em></h2>
+  <a class="mail" href="mailto:xfixcy6543@gmail.com" data-magnetic><span>xfixcy6543@gmail.com</span></a>
 </section>
 </main>
 
-<footer class="foot">
-  <span class="mark">Q<i>-</i>AI</span>
-  <span class="meta">Exploring Intelligence. Shaping Tomorrow.</span>
-  <span class="meta">© <span id="yr">2026</span> Q-AI. All rights reserved.</span>
-</footer>
+<footer class="foot"><span class="mark">Q<i>-</i>AI</span><span class="meta">Exploring Intelligence. Shaping Tomorrow.</span><span class="meta">© <span id="yr">2026</span> Q-AI. All rights reserved.</span></footer>
 
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
